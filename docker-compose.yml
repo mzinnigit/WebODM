@@ -20,8 +20,7 @@ services:
     volumes:
       - ${WO_MEDIA_DIR}:/webodm/app/media:z
     ports:
-      - "${WO_PORT}:8000/tcp"
-      - "${WO_PORT}:8000/udp"
+      - "127.0.0.1:${WO_PORT}:8000/tcp"
     depends_on:
       - db
       - broker
