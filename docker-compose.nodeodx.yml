@@ -9,7 +9,7 @@ services:
     environment:
       - WO_DEFAULT_NODES
   node-odx-1:
-    image: webodm/nodeodx
+    image: webodm/nodeodx:2.4.0
     container_name: node-odx-1
     expose:
       - "3000"
